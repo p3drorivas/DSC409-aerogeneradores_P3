@@ -1,0 +1,52 @@
+{
+  "artefacto": "v3.0",
+  "fecha_congelamiento": "2026-12-16",
+  "origen": "PoC v2.0 de P2 (C1, C2, C3) sin cambios de modelo ni de entrenamiento",
+  "datos": {
+    "recortes": 1200,
+    "fotografias": 300,
+    "recortes_por_foto": 4,
+    "semilla_datos": 42,
+    "tam": 128,
+    "particion": "data/splits_P2.csv",
+    "sha256_particion": "712d7574697693a6ecd6d89c24ee2d5b012b0221af278741283dc54770776ebe",
+    "tamanos": {"entrenamiento": 844, "validacion": 172, "prueba": 184}
+  },
+  "cnn": {
+    "bloques": [32, 64],
+    "kernel": 3,
+    "maxpooling": 2,
+    "dropout": 0.3,
+    "densa": 64,
+    "optimizador": "Adam",
+    "tasa": 0.001,
+    "lote": 32,
+    "epocas_max": 30,
+    "paciencia": 5,
+    "monitor": "val_loss",
+    "restore_best_weights": true,
+    "pesos_de_clase": "balanced"
+  },
+  "umbral_red1": 0.5,
+  "lvq1": {"prototipos_por_nivel": 3, "epocas": 40, "tasa_inicial": 0.05, "tasa": "decreciente lineal", "rasgos": "capa densa de 64 de la red 2, estandarizados", "inicio": "k-medias por nivel (n_init=5)"},
+  "semillas": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "condiciones": {"C1": "cascada de 3 CNN", "C2": "red unica de 10 clases", "C3": "cascada con LVQ1 en la gravedad"},
+  "protocolo_prueba": {
+    "evaluaciones_por_condicion_y_semilla": 1,
+    "metrica_principal": "F1 macro de extremo a extremo (10 categorias)",
+    "contraste": "t pareada por semilla, bilateral",
+    "alfa": 0.05,
+    "ic": 0.95,
+    "efecto": "dz",
+    "diferencia_relevante": 0.02,
+    "hipotesis": {"H1": "C2 - C1 != 0", "H2": "C3 - C1 != 0"},
+    "correccion_informativa": "Holm"
+  },
+  "exploratorio": {
+    "umbral_red1": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+    "sin_semilla": 4,
+    "oraculos": ["red 1", "redes 1 y 2"],
+    "perturbaciones": {"brillo": 0.6, "ruido_gaussiano_sigma": 15, "desenfoque_gaussiano_sigma": 1.5, "semilla_ruido": 123},
+    "computo": ["parametros", "minutos de entrenamiento por semilla", "ms de inferencia por recorte en CPU"]
+  }
+}

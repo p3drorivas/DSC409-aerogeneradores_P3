@@ -1,0 +1,11 @@
+# Versiones de la ejecución del equipo (16 dic 2026, CPU). En Colab basta con las versiones que trae el entorno.
+tensorflow==2.22.0        # en una máquina sin GPU puede usarse tensorflow-cpu==2.22.0
+keras==3.16.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+nbconvert==7.18.0
+ipykernel==7.4.0
