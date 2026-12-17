@@ -2,9 +2,9 @@
 # # DSC409 · P3 · Artefacto reproducible v3.0
 # ## Cascada de tres redes frente a red única para clasificar fallas en palas de aerogenerador: validación en la prueba reservada
 #
-# Repositorio: https://github.com/Lucecitaxd/DSC409-aerogeneradores-P3
+# Repositorio: https://github.com/p3drorivas/DSC409-aerogeneradores_P3
 #
-# [Abrir en Google Colab](https://colab.research.google.com/github/Lucecitaxd/DSC409-aerogeneradores-P3/blob/main/notebooks/03_artefacto_v3.0.ipynb) (el repo debe ser público)
+# [Abrir en Google Colab](https://colab.research.google.com/github/p3drorivas/DSC409-aerogeneradores_P3/blob/main/notebooks/03_artefacto_v3.0.ipynb) (el repo debe ser público)
 #
 # **Qué hace.** Toma la PoC v2.0 de P2 **sin cambiar modelos ni entrenamiento** y evalúa por primera vez las tres condiciones en la **partición de prueba reservada** (184 recortes), con la configuración congelada en `docs/configuracion_congelada_P3.json`.
 #
@@ -42,7 +42,7 @@ tf.get_logger().setLevel(logging.ERROR)
 HASH_CONFIG = "73f07b7d36ab382638e76693e74544cb3d969da82da05cdc48ff0d37056b0747"   # docs/configuracion_congelada_P3.json
 HASH_SPLITS = "712d7574697693a6ecd6d89c24ee2d5b012b0221af278741283dc54770776ebe"   # data/splits_P2.csv (partición de P2)
 
-URL_REPO = "https://github.com/Lucecitaxd/DSC409-aerogeneradores-P3"
+URL_REPO = "https://github.com/p3drorivas/DSC409-aerogeneradores_P3"
 
 def raiz_repo():
     for p in [Path.cwd(), Path.cwd().parent, Path("/content/DSC409-aerogeneradores-P3")]:
