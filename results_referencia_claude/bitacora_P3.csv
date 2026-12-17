@@ -1,0 +1,51 @@
+fecha,condicion,modelo,semilla,epocas,mejor_epoca,minutos,observacion
+2026-12-16 01:43,C1,red 1 presencia,0,30,30,1.19,colapso: AUC < 0.6 en prueba
+2026-12-16 01:43,C1,red 2 tipo,0,11,6,0.25,
+2026-12-16 01:43,C1,red 3 gravedad,0,10,5,0.25,
+2026-12-16 01:43,C3,LVQ1 gravedad,0,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:43,C2,red única 10 clases,0,14,9,0.55,
+2026-12-16 01:45,C1,red 1 presencia,1,7,2,0.3,colapso: AUC < 0.6 en prueba
+2026-12-16 01:45,C1,red 2 tipo,1,19,14,0.44,
+2026-12-16 01:45,C1,red 3 gravedad,1,6,1,0.18,
+2026-12-16 01:45,C3,LVQ1 gravedad,1,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:45,C2,red única 10 clases,1,7,2,0.38,
+2026-12-16 01:47,C1,red 1 presencia,2,16,11,0.77,
+2026-12-16 01:47,C1,red 2 tipo,2,13,8,0.31,
+2026-12-16 01:47,C1,red 3 gravedad,2,7,2,0.17,
+2026-12-16 01:47,C3,LVQ1 gravedad,2,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:47,C2,red única 10 clases,2,9,4,0.34,
+2026-12-16 01:49,C1,red 1 presencia,3,30,30,1.09,colapso: AUC < 0.6 en prueba
+2026-12-16 01:49,C1,red 2 tipo,3,13,8,0.28,
+2026-12-16 01:49,C1,red 3 gravedad,3,11,6,0.23,
+2026-12-16 01:49,C3,LVQ1 gravedad,3,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:49,C2,red única 10 clases,3,12,7,0.46,
+2026-12-16 01:52,C1,red 1 presencia,4,30,27,1.25,
+2026-12-16 01:52,C1,red 2 tipo,4,15,10,0.35,
+2026-12-16 01:52,C1,red 3 gravedad,4,6,1,0.15,
+2026-12-16 01:52,C3,LVQ1 gravedad,4,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:52,C2,red única 10 clases,4,30,30,1.15,
+2026-12-16 01:54,C1,red 1 presencia,5,23,18,0.88,
+2026-12-16 01:54,C1,red 2 tipo,5,10,5,0.28,
+2026-12-16 01:54,C1,red 3 gravedad,5,7,2,0.18,
+2026-12-16 01:54,C3,LVQ1 gravedad,5,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:54,C2,red única 10 clases,5,11,6,0.58,
+2026-12-16 01:56,C1,red 1 presencia,6,21,16,0.88,
+2026-12-16 01:56,C1,red 2 tipo,6,16,11,0.35,
+2026-12-16 01:56,C1,red 3 gravedad,6,9,4,0.2,
+2026-12-16 01:56,C3,LVQ1 gravedad,6,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:56,C2,red única 10 clases,6,12,7,0.57,
+2026-12-16 01:58,C1,red 1 presencia,7,30,27,1.21,
+2026-12-16 01:58,C1,red 2 tipo,7,13,8,0.27,
+2026-12-16 01:58,C1,red 3 gravedad,7,8,3,0.18,
+2026-12-16 01:58,C3,LVQ1 gravedad,7,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 01:58,C2,red única 10 clases,7,13,8,0.51,
+2026-12-16 02:00,C1,red 1 presencia,8,20,15,0.83,
+2026-12-16 02:00,C1,red 2 tipo,8,11,6,0.26,
+2026-12-16 02:00,C1,red 3 gravedad,8,7,2,0.2,
+2026-12-16 02:00,C3,LVQ1 gravedad,8,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 02:00,C2,red única 10 clases,8,11,6,0.5,
+2026-12-16 02:02,C1,red 1 presencia,9,19,14,0.8,
+2026-12-16 02:02,C1,red 2 tipo,9,13,8,0.32,
+2026-12-16 02:02,C1,red 3 gravedad,9,6,1,0.14,
+2026-12-16 02:02,C3,LVQ1 gravedad,9,,,0.01,"3 prototipos por nivel, 40 épocas; redes 1 y 2 de C1"
+2026-12-16 02:02,C2,red única 10 clases,9,12,7,0.51,
