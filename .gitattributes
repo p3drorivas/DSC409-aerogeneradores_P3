@@ -1,3 +1,0 @@
-# Mantener los bytes exactos: las huellas SHA-256 se verifican en el notebook
-*.csv  -text
-*.json -text
