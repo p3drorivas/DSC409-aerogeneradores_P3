@@ -7,10 +7,10 @@ Base: P2 · PoC v2.0 **sin modificar** (ver `docs/registro_congelamiento_P3.md`)
 | Paso | Qué es | Estado |
 |---|---|---|
 | 01 | Congelar configuración | Hecho: huellas, versiones, base (C1), propuesta (C3), criterio de reproducción |
-| 02 | Validar sobre datos reservados | Listo y activado (`src/prueba_P3.py`). Prueba nueva, semilla 43, 184 recortes (entradas 14 y 16). **No ejecutado.** Se corre una sola vez |
-| 03 | Evaluar límites | Listo (`src/limites_P3.py`), solo validación: umbral, ablación con oráculo, perturbaciones, costo. **No ejecutado** |
-| 04 | Reproducir y auditar | Pendiente. Otra integrante, entorno limpio. Plantilla: `docs/registro_reproduccion_P3.md` |
-| 05 | Comunicar | Insumos automáticos con `src/figuras_P3.py` (tablas y figuras). El texto del paper se corrige con esos archivos |
+| 02 | Validar sobre datos reservados | **Ejecutado** el 19 dic. 2026 (ejecución oficial, Colab 2026.10, GPU T4). Prueba nueva, semilla 43, 184 recortes. Resultados en `resultados_oficiales_P3/` |
+| 03 | Evaluar límites | **Ejecutado** en la misma corrida, solo validación: umbral 0.1 a 0.9, ablación con oráculo, perturbaciones y costo. Resultados en `resultados_oficiales_P3/` |
+| 04 | Reproducir y auditar | Pendiente. Lo hace Pedro Cruz Rivas en una sesión nueva de Colab, con su propia cuenta. Plantilla: `docs/registro_reproduccion_P3.md` |
+| 05 | Comunicar | Paper v3.0 con las cifras de `resultados_oficiales_P3/`. Falta completar el Anexo C con la reproducción |
 
 ## Pasos de ejecución en Colab
 
