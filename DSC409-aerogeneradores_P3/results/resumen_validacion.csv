@@ -1,0 +1,7 @@
+metrica,media,desviacion
+1. F1 de la red 1 (presencia de falla),0.9417405492988692,0.025447986267649398
+"2. F1 macro de la red 2 (tipo, sobre fallas reales)",0.7477493927962143,0.03207132077470453
+"3. F1 macro de la red 3 (gravedad, sobre fallas reales)",0.2466775651269835,0.07058785979895695
+4. F1 macro de extremo a extremo (principal),0.21952874001302627,0.016640937009688328
+5. Fallas no detectadas por la red 1 (%),11.363636363636365,4.9532942540234925
+6. Tiempo de entrenamiento por semilla (min),2.292464412583245,0.5347485033542513

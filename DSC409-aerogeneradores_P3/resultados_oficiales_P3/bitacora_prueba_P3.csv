@@ -1,0 +1,51 @@
+fecha,condicion,modelo,semilla,epocas,mejor_epoca,minutos,observacion
+2026-12-19 07:29,C1,red 1 presencia,0,15.0,10.0,0.34,
+2026-12-19 07:29,C1,red 2 tipo,0,12.0,7.0,0.22,
+2026-12-19 07:29,C1,red 3 gravedad,0,8.0,3.0,0.15,
+2026-12-19 07:29,C3,LVQ1 gravedad,0,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:30,C2,red única 10 clases,0,14.0,9.0,0.25,
+2026-12-19 07:30,C1,red 1 presencia,1,17.0,12.0,0.25,
+2026-12-19 07:30,C1,red 2 tipo,1,20.0,15.0,0.21,
+2026-12-19 07:30,C1,red 3 gravedad,1,11.0,6.0,0.16,
+2026-12-19 07:30,C3,LVQ1 gravedad,1,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:31,C2,red única 10 clases,1,13.0,8.0,0.29,
+2026-12-19 07:31,C1,red 1 presencia,2,24.0,19.0,0.32,
+2026-12-19 07:31,C1,red 2 tipo,2,11.0,6.0,0.17,
+2026-12-19 07:31,C1,red 3 gravedad,2,9.0,4.0,0.14,
+2026-12-19 07:31,C3,LVQ1 gravedad,2,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:31,C2,red única 10 clases,2,9.0,4.0,0.17,
+2026-12-19 07:32,C1,red 1 presencia,3,30.0,28.0,0.36,
+2026-12-19 07:32,C1,red 2 tipo,3,15.0,10.0,0.19,
+2026-12-19 07:32,C1,red 3 gravedad,3,6.0,1.0,0.14,
+2026-12-19 07:32,C3,LVQ1 gravedad,3,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:32,C2,red única 10 clases,3,10.0,5.0,0.27,
+2026-12-19 07:33,C1,red 1 presencia,4,6.0,1.0,0.16,
+2026-12-19 07:33,C1,red 2 tipo,4,16.0,11.0,0.19,
+2026-12-19 07:33,C1,red 3 gravedad,4,8.0,3.0,0.15,
+2026-12-19 07:33,C3,LVQ1 gravedad,4,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:33,C2,red única 10 clases,4,16.0,11.0,0.25,
+2026-12-19 07:34,C1,red 1 presencia,5,30.0,29.0,0.38,
+2026-12-19 07:34,C1,red 2 tipo,5,10.0,5.0,0.16,
+2026-12-19 07:34,C1,red 3 gravedad,5,10.0,5.0,0.15,
+2026-12-19 07:34,C3,LVQ1 gravedad,5,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:34,C2,red única 10 clases,5,10.0,5.0,0.18,
+2026-12-19 07:35,C1,red 1 presencia,6,30.0,25.0,0.36,
+2026-12-19 07:35,C1,red 2 tipo,6,11.0,6.0,0.16,
+2026-12-19 07:35,C1,red 3 gravedad,6,9.0,4.0,0.15,
+2026-12-19 07:35,C3,LVQ1 gravedad,6,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:35,C2,red única 10 clases,6,11.0,6.0,0.21,
+2026-12-19 07:36,C1,red 1 presencia,7,22.0,17.0,0.31,
+2026-12-19 07:36,C1,red 2 tipo,7,15.0,10.0,0.17,
+2026-12-19 07:36,C1,red 3 gravedad,7,7.0,2.0,0.14,
+2026-12-19 07:36,C3,LVQ1 gravedad,7,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:36,C2,red única 10 clases,7,12.0,7.0,0.22,
+2026-12-19 07:37,C1,red 1 presencia,8,30.0,25.0,0.38,
+2026-12-19 07:37,C1,red 2 tipo,8,11.0,6.0,0.16,
+2026-12-19 07:37,C1,red 3 gravedad,8,8.0,3.0,0.15,
+2026-12-19 07:37,C3,LVQ1 gravedad,8,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:37,C2,red única 10 clases,8,10.0,5.0,0.19,
+2026-12-19 07:37,C1,red 1 presencia,9,14.0,9.0,0.22,
+2026-12-19 07:38,C1,red 2 tipo,9,11.0,6.0,0.16,
+2026-12-19 07:38,C1,red 3 gravedad,9,10.0,5.0,0.14,
+2026-12-19 07:38,C3,LVQ1 gravedad,9,,,0.03,"3 prototipos por nivel, 40 épocas; redes 1 y 2 reutilizadas de C1"
+2026-12-19 07:38,C2,red única 10 clases,9,11.0,6.0,0.19,

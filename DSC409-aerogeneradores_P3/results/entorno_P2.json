@@ -1,0 +1,43 @@
+{
+  "version": "PoC v2.0",
+  "modo": "P2",
+  "fecha": "2026-12-12 16:53",
+  "python": "3.13.18",
+  "tensorflow": "2.21.0",
+  "numpy": "2.4.6",
+  "scikit_learn": "1.6.1",
+  "scipy": "1.16.3",
+  "opencv": "4.14.0",
+  "gpu": true,
+  "semillas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sha256_splits": "712d7574697693a6ecd6d89c24ee2d5b012b0221af278741283dc54770776ebe",
+  "condiciones": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "igual_a_P1": false,
+  "epocas_max": 30,
+  "paciencia": 5,
+  "lote": 32,
+  "tasa": 0.001,
+  "umbral": 0.5,
+  "lvq": {
+    "prototipos_por_nivel": 3,
+    "epocas": 40,
+    "tasa": 0.05
+  },
+  "prueba_usada": false,
+  "minutos_totales": 9.5
+}

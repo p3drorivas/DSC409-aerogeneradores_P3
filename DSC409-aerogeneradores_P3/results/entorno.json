@@ -1,0 +1,20 @@
+{
+  "protocolo": "v1.0",
+  "modo": "protocolo",
+  "fecha": "2026-12-11 12:13",
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "numpy": "2.5.3",
+  "scikit_learn": "1.9.1",
+  "opencv": "5.0.0",
+  "gpu": false,
+  "semillas": [
+    0,
+    1,
+    2
+  ],
+  "semilla_datos": 42,
+  "semilla_particion": 42,
+  "recortes": 1200,
+  "sha256_splits": "13e860378f9cd03eaa8aeae1e298ba6b6426d744be9010cf74baa4cf86a2d995"
+}

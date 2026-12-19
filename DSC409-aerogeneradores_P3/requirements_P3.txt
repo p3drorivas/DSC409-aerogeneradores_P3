@@ -1,0 +1,13 @@
+# Versiones registradas en results/entorno_P2.json (ejecución P2 v2.0, 12-dic-2026).
+# Instalar exactamente estas versiones para la reproducción en entorno limpio.
+# pandas, matplotlib y jupyter no quedaron registradas en entorno_P2.json: registrar
+# las versiones realmente instaladas en la reproducción (paso 04).
+tensorflow==2.21.0
+numpy==2.4.6
+scikit-learn==1.6.1
+scipy==1.16.3
+opencv-python-headless==4.14.0.94
+pandas
+matplotlib
+jupyter
+tabulate==0.9.0

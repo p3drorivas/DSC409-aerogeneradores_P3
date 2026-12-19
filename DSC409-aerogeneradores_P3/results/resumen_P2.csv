@@ -1,0 +1,6 @@
+,f1_extremo,f1_extremo,f1_presencia,f1_presencia,f1_tipo,f1_tipo,f1_gravedad,f1_gravedad,no_detectadas,no_detectadas,minutos,minutos
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+condicion,,,,,,,,,,,,
+C1,0.204,0.06,0.81,0.169,0.526,0.201,0.235,0.11,32.911,25.345,0.622,0.102
+C2,0.15,0.033,0.611,0.166,0.454,0.161,0.26,0.082,33.671,21.558,0.201,0.03
+C3,0.17,0.04,0.81,0.169,0.526,0.201,0.137,0.055,32.911,25.345,0.51,0.093
